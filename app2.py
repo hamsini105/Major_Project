@@ -713,7 +713,7 @@ if analyze:
                     st.error("Failed to fetch comparison URL.")
 
     with tab3:
-        st.subheader("✨ AEO / Featured Snippets")
+        st.subheader("AEO / Featured Snippets")
         ans = answer_block_detection(soup)
         if ans["has_answer_block"]:
             st.success("Answer-like block detected.")
