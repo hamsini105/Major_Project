@@ -1,0 +1,125 @@
+{
+  "url": "https://www.rewordium.tech/",
+  "scores": {
+    "overall": 62.0,
+    "technical": 70,
+    "onpage": 75,
+    "semantic": 30
+  },
+  "features": {
+    "https": true,
+    "robots_ok": true,
+    "status_code_200": true,
+    "title": "Rewordium - AI Writing Assistant",
+    "title_len": 32,
+    "meta": "Transform your writing with cutting-edge AI technology. Experience lightning-fast, privacy-first assistance that adapts to your unique voice and style.",
+    "meta_len": 151,
+    "canonical": false,
+    "mobile_viewport": true,
+    "h1_count": 2,
+    "headings": {
+      "h1": 2,
+      "h2": 7,
+      "h3": 22,
+      "h4": 2,
+      "h5": 0,
+      "h6": 0
+    },
+    "img_count": 0,
+    "img_alt_ratio": 1.0,
+    "internal_links_count": 0,
+    "external_links_count": 0,
+    "has_json_ld": false,
+    "has_faq": false,
+    "word_count": 683,
+    "flesch": 37.01,
+    "concise_paragraphs": true,
+    "top_terms": [
+      [
+        "your",
+        20
+      ],
+      [
+        "rewordium",
+        13
+      ],
+      [
+        "writing",
+        13
+      ],
+      [
+        "you",
+        11
+      ],
+      [
+        "context",
+        8
+      ],
+      [
+        "features",
+        7
+      ],
+      [
+        "tone",
+        7
+      ],
+      [
+        "support",
+        7
+      ],
+      [
+        "keyboard",
+        6
+      ],
+      [
+        "data",
+        6
+      ],
+      [
+        "powered",
+        5
+      ],
+      [
+        "our",
+        5
+      ],
+      [
+        "what",
+        5
+      ],
+      [
+        "smart",
+        5
+      ],
+      [
+        "knowledge",
+        5
+      ]
+    ],
+    "keyword_in_title": true,
+    "keyword_in_meta": false,
+    "keyword_density_title_kw": 1.9034,
+    "tech_score": 70,
+    "onpage_score": 75,
+    "semantic_score": 30,
+    "overall_score": 62.0
+  },
+  "recommendations": [
+    [
+      "Medium",
+      "Add canonical link tag."
+    ],
+    [
+      "Medium",
+      "Consider a longer title including target keywords."
+    ],
+    [
+      "Medium",
+      "Add FAQ or Q&A blocks for AEO."
+    ],
+    [
+      "Medium",
+      "Add JSON-LD structured data where appropriate."
+    ]
+  ]
+}
